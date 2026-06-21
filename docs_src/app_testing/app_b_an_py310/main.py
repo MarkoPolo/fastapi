@@ -3,7 +3,7 @@ from typing import Annotated
 from fastapi import FastAPI, Header, HTTPException
 from pydantic import BaseModel
 
-fake_secret_token = "coneofsilence"
+fake_secret_token = "coneofsilence"  # noqa: S105
 
 fake_db = {
     "foo": {"id": "foo", "title": "Foo", "description": "There goes my hero"},
