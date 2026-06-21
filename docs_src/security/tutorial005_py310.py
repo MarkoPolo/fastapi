@@ -159,7 +159,7 @@ async def login_for_access_token(
         data={"sub": user.username, "scope": " ".join(form_data.scopes)},
         expires_delta=access_token_expires,
     )
-    return Token(access_token=access_token, token_type="bearer")
+    return Token(access_token=access_token, token_type="bearer")  # noqa: S106
 
 
 @app.get("/users/me/")
